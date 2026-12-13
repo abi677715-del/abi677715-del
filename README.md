@@ -1,0 +1,46 @@
+<h1 align="center">Hi, I'm Hav Tsegayea 👋</h1>
+<h3 align="center">Software &amp; Blockchain Developer — turning complex logic into decentralized reality</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white" alt="Solidity">
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS">
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+</p>
+
+---
+
+### 🚀 About me
+
+- 🔗 I build **Web3 and fintech products**: smart contracts, trading platforms and the backends that keep money safe.
+- 💱 I care about systems where **every coin is accounted for**: idempotent payments, ledgers, audit trails and real-time updates.
+- 🌍 Building from Ethiopia for users across Africa, with mobile-first apps that work on slow networks.
+- 🤝 Open to collaboration on **DeFi, P2P trading and payment** projects.
+
+### 🛠️ Featured projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**Kuno P2P Platform**](https://github.com/abi677715-del/kuno-p2p-platform) | A fiat ⇄ USDT peer-to-peer trading platform: buyers and sellers trade crypto for local money safely. | TypeScript |
+| [**Magnet**](https://github.com/abi677715-del/Magnet) | A platform for finding the right partner, built in TypeScript. | TypeScript |
+
+### 🧰 Toolbox
+
+**Blockchain:** Solidity · smart contracts · USDT / stablecoins · wallets
+**Backend:** Node.js · NestJS · REST APIs · PostgreSQL · Prisma · payment integrations
+**Frontend & mobile:** React · Next.js · Android (Trusted Web Activity)
+**Ops:** GitHub Actions · Railway · automated tests and CI
+
+### 📊 GitHub stats
+
+<p align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=abi677715-del&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats">
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abi677715-del&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages">
+</p>
+
+---
+
+<p align="center">💬 Want to work together? Open an issue on one of my projects or follow me here on GitHub.</p>
