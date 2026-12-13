@@ -1,5 +1,10 @@
-<h1 align="center">Hi, I'm Hav Tsegayea 👋</h1>
-<h3 align="center">Software &amp; Blockchain Developer — turning complex logic into decentralized reality</h3>
+<p align="center">
+  <img src="./assets/banner.svg" width="100%" alt="Hav Tsegayea — Software and Blockchain Developer">
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=22D3EE&center=true&vCenter=true&width=640&lines=Smart+contracts+in+Solidity+%26+Rust;Fiat+%E2%87%84+USDT+peer-to-peer+trading;Ledgers+where+every+coin+is+accounted+for;Building+Web3+from+Ethiopia+%F0%9F%87%AA%F0%9F%87%B9" alt="Smart contracts · P2P trading · Ledgers · Building Web3 from Ethiopia">
+</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white" alt="Solidity">
