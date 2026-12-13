@@ -16,7 +16,7 @@
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
 </p>
 
----
+<p align="center"><img src="./assets/divider.svg" width="100%" alt=""></p>
 
 ### 🚀 About me
 
@@ -24,6 +24,14 @@
 - 💱 I care about systems where **every coin is accounted for**: idempotent payments, ledgers, audit trails and real-time updates.
 - 🌍 Building from Ethiopia for users across Africa, with mobile-first apps that work on slow networks.
 - 🤝 Open to collaboration on **DeFi, P2P trading and payment** projects.
+
+### ⛓️ What I build
+
+<p align="center">
+  <img src="./assets/contract.svg" width="90%" alt="A code editor typing a Solidity escrow contract and deploying it">
+</p>
+
+<p align="center"><img src="./assets/divider.svg" width="100%" alt=""></p>
 
 ### 🛠️ Featured projects
 
@@ -39,6 +47,8 @@
 **Frontend & mobile:** React · Next.js · Android (Trusted Web Activity)
 **Ops:** GitHub Actions · Railway · automated tests and CI
 
+<p align="center"><img src="./assets/divider.svg" width="100%" alt=""></p>
+
 ### 📊 GitHub stats
 
 <p align="center">
@@ -46,6 +56,6 @@
   <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abi677715-del&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages">
 </p>
 
----
+<p align="center"><img src="./assets/divider.svg" width="100%" alt=""></p>
 
 <p align="center">💬 Want to work together? Open an issue on one of my projects or follow me here on GitHub.</p>
