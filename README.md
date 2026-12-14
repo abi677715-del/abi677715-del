@@ -23,7 +23,7 @@
 - 🔗 I build **Web3 and fintech products**: smart contracts, trading platforms and the backends that keep money safe.
 - 💱 I care about systems where **every coin is accounted for**: idempotent payments, ledgers, audit trails and real-time updates.
 - 🌍 Building from Ethiopia for users across Africa, with mobile-first apps that work on slow networks.
-- 🔐 Following **post-quantum cryptography** and what it means for blockchain signatures.
+- 🔐 Working on **post-quantum cryptography** for blockchains: see [pq-wallet-signer](https://github.com/abi677715-del/pq-wallet-signer).
 - 🤝 Open to collaboration on **DeFi, P2P trading and payment** projects.
 
 ### ⛓️ What I build
@@ -50,6 +50,8 @@ A large quantum computer would break **RSA and the elliptic-curve signatures (EC
 | **2022** | Kyber, Dilithium, FALCON and SPHINCS+ win; Rainbow and SIKE are broken on ordinary laptops. |
 | **2024** | **FIPS 203 (ML-KEM), 204 (ML-DSA) and 205 (SLH-DSA)** are published; browsers, Signal and iMessage go post-quantum. |
 
+🛠️ **Built:** [pq-wallet-signer](https://github.com/abi677715-del/pq-wallet-signer): post-quantum and hybrid transaction signing, with real size and speed numbers.
+
 📖 **[Read the full history →](./POST-QUANTUM.md)**
 
 <p align="center"><img src="./assets/divider.svg" width="100%" alt=""></p>
@@ -58,6 +60,7 @@ A large quantum computer would break **RSA and the elliptic-curve signatures (EC
 
 | Project | What it is | Stack |
 |---|---|---|
+| [**pq-wallet-signer**](https://github.com/abi677715-del/pq-wallet-signer) 🆕 | Signs blockchain transactions with the **NIST post-quantum standards** (ML-DSA, SLH-DSA) and a **hybrid ECDSA + ML-DSA** that stays safe if either breaks, and measures the cost: post-quantum signatures are 50–120× bigger than ECDSA. | TypeScript · ML-DSA · SLH-DSA |
 | [**Kuno P2P Platform**](https://github.com/abi677715-del/kuno-p2p-platform) | A fiat ⇄ USDT peer-to-peer trading platform: buyers and sellers trade crypto for local money safely. | TypeScript |
 | [**Magnet**](https://github.com/abi677715-del/Magnet) | A platform for finding the right partner, built in TypeScript. | TypeScript |
 
