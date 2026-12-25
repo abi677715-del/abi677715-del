@@ -8,9 +8,9 @@
 ## `> ls ./projects`
 
 <p align="center">
-  <a href="https://github.com/abi677715-del/kuno-p2p-platform"><img src="./assets/project-kuno.webp" width="32%" alt="Kuno P2P: a dollar coin and a birr coin circling each other"></a>
-  <a href="https://github.com/abi677715-del/pq-wallet-signer"><img src="./assets/project-pq.webp" width="32%" alt="pq-wallet-signer: a turning padlock whose body is a lattice"></a>
-  <a href="https://github.com/abi677715-del/Magnet"><img src="./assets/project-magnet.webp" width="32%" alt="Magnet: a magnet pulling in small cubes"></a>
+  <a href="https://github.com/abi677715-del/kuno-p2p-platform"><img src="./assets/project-kuno.webp" width="16%" alt="Kuno P2P: a dollar coin and a birr coin circling each other"></a>
+  <a href="https://github.com/abi677715-del/pq-wallet-signer"><img src="./assets/project-pq.webp" width="16%" alt="pq-wallet-signer: a turning padlock whose body is a lattice"></a>
+  <a href="https://github.com/abi677715-del/Magnet"><img src="./assets/project-magnet.webp" width="16%" alt="Magnet: a magnet pulling in small cubes"></a>
 </p>
 
 ### [`./kuno-p2p-platform`](https://github.com/abi677715-del/kuno-p2p-platform)
