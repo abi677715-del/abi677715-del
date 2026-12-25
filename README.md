@@ -1,42 +1,64 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/hero-still.png">
-  <img src="./assets/hero.webp" width="100%" alt="Hav Tsegayea. Crypto payment platforms and post-quantum signing. An orange coin turns inside a brass and ivory lattice.">
+  <img src="./assets/hero.webp" width="100%" alt="HAV TSEGAYEA in turning 3D blocks of green light, in front of falling Ethiopic letters. Below, a terminal types: ./build --blockchain --payments --post-quantum">
 </picture>
 
-I'm a software and blockchain developer building from Ethiopia 🇪🇹. I work on the parts of a product that hold money: escrow, wallets, ledgers and transaction signing.
+<img src="./assets/about.svg" width="100%" alt="A Solidity contract describing Hav Tsegayea: a blockchain developer based in Ethiopia who builds crypto payment platforms, studies post-quantum signing, is open to collaborate, and focuses on escrow, wallets and ledgers.">
 
-## Projects
+## `> ls ./projects`
 
 <p align="center">
-  <a href="https://github.com/abi677715-del/kuno-p2p-platform"><img src="./assets/project-kuno.png" width="32%" alt="Kuno P2P: a dollar coin and a birr coin"></a>
-  <a href="https://github.com/abi677715-del/pq-wallet-signer"><img src="./assets/project-pq.png" width="32%" alt="pq-wallet-signer: a padlock whose body is a lattice with a coin inside"></a>
-  <a href="https://github.com/abi677715-del/Magnet"><img src="./assets/project-magnet.png" width="32%" alt="Magnet: a horseshoe magnet pulling in small spheres"></a>
+  <a href="https://github.com/abi677715-del/kuno-p2p-platform"><img src="./assets/project-kuno.webp" width="32%" alt="Kuno P2P: a dollar coin and a birr coin circling each other"></a>
+  <a href="https://github.com/abi677715-del/pq-wallet-signer"><img src="./assets/project-pq.webp" width="32%" alt="pq-wallet-signer: a turning padlock whose body is a lattice"></a>
+  <a href="https://github.com/abi677715-del/Magnet"><img src="./assets/project-magnet.webp" width="32%" alt="Magnet: a magnet pulling in small cubes"></a>
 </p>
 
-**[Kuno P2P](https://github.com/abi677715-del/kuno-p2p-platform)** lets people trade USDT for Ethiopian birr directly with each other. The seller's USDT stays in escrow until they confirm the payment, with identity checks, 2FA, trade chat and dispute handling.<br>
-<sub>NestJS, Next.js, PostgreSQL, Prisma</sub>
+### [`./kuno-p2p-platform`](https://github.com/abi677715-del/kuno-p2p-platform)
 
-**[pq-wallet-signer](https://github.com/abi677715-del/pq-wallet-signer)** signs blockchain transactions with the NIST post-quantum standards, or with a hybrid that is only valid when both the ECDSA and ML-DSA signatures check out. It is a research project, not an audited wallet.<br>
-<sub>TypeScript, ML-DSA, SLH-DSA</sub>
+```diff
++ swap USDT and Ethiopian birr
++ seller's USDT is held in escrow
++ ID checks, 2FA, chat, disputes
++ [NestJS, Next.js, PostgreSQL]
+```
 
-**[Magnet](https://github.com/abi677715-del/Magnet)** finds affiliate partners with AI web search, rejects any address that wasn't in the real search results, and tracks each partner from found to registered.<br>
-<sub>NestJS, PostgreSQL, Prisma, Claude</sub>
+### [`./pq-wallet-signer`](https://github.com/abi677715-del/pq-wallet-signer)
 
-## What quantum-safe signing costs
+```diff
++ sign with post-quantum standards
++ hybrid: ECDSA + ML-DSA must agree
++ research project, not audited
++ [TypeScript, ML-DSA, SLH-DSA]
+```
 
-A large quantum computer could forge the ECDSA signatures that Bitcoin and Ethereum rely on. The replacements are ready, but they are much bigger. Each cube below is 64 bytes, the size of one ECDSA signature.
+### [`./magnet`](https://github.com/abi677715-del/Magnet)
 
-<img src="./assets/signature-sizes.png" width="100%" alt="Signature sizes as stacks of 64-byte cubes. ECDSA: 64 bytes, 1 cube. ML-DSA: 3,309 bytes, 52 cubes. Hybrid: 3,375 bytes, 53 cubes. SLH-DSA: 7,856 bytes, 123 cubes.">
+```diff
++ find affiliate partners with AI
++ reject links not in real results
++ track them from found to signed up
++ [NestJS, PostgreSQL, Claude]
+```
 
-I measured these in [pq-wallet-signer](https://github.com/abi677715-del/pq-wallet-signer), along with signing and verification times. For the background, read my [short history of post-quantum cryptography](./POST-QUANTUM.md).
+## `> ./measure --signatures`
 
-## What I work with
+```diff
++ quantum computers threaten ECDSA
++ the replacements are much bigger
++ 1 cube = 64 bytes = 1 ECDSA sig
+```
 
-- **Blockchain:** Solidity, Rust, ethers, USDT on TRON
-- **Backend:** TypeScript, Node.js, NestJS, PostgreSQL, Prisma, Socket.IO
-- **Frontend:** React, Next.js, Tailwind CSS
-- **Cryptography:** ECDSA, ML-DSA, SLH-DSA
+<img src="./assets/signature-sizes.webp" width="100%" alt="Signature sizes as turning 3D stacks of 64-byte cubes. ECDSA: 64 bytes, 1 cube. ML-DSA: 3,309 bytes, 52 cubes. Hybrid: 3,375 bytes, 53 cubes. SLH-DSA: 7,856 bytes, 123 cubes.">
 
-## Work with me
+[`cat results.md`](https://github.com/abi677715-del/pq-wallet-signer#readme) · [`cat post-quantum-history.md`](./POST-QUANTUM.md)
 
-I'm open to collaborating on DeFi, P2P trading and payment projects. Open an issue on any of my repositories to start a conversation.
+## `> cat stack.rs`
+
+<img src="./assets/stack.svg" width="100%" alt="Stack. Blockchain: Solidity, Rust, ethers. Backend: TypeScript, Node.js, NestJS. Data: PostgreSQL, Prisma, Socket.IO. Frontend: React, Next.js, Tailwind CSS. Cryptography: ECDSA, ML-DSA, SLH-DSA.">
+
+## `> ./connect`
+
+```diff
++ open to DeFi, P2P and payments
++ open an issue on any repo to start
+```
